@@ -2,8 +2,10 @@
   --text-primary: #4a3f3f;
   --text-secondary: #5c4f4f;
 
-  --primary-bg: #f3dfe6;
   --card-bg: #fff9f6;
+  --page-bg: #f2e9e4; 
+  --top-wave: #e4bdc7; 
+  --bottom-wave: #f1d6dd; 
 
   --border-color: #e0bfc9;
 
@@ -16,7 +18,7 @@
 
   --tag-bg: #d2c3bd;
 
-  --primary-title-size: 4.5rem;
+  --primary-title-size: 5rem;
   --secondary-title-size: 3.5rem;
 
   --about-link-color: #b86b7c;
@@ -37,18 +39,10 @@ body {
   color: var(--text-secondary);
 }
 
-#homeSection {
-  /* top wave: e0bfc9
-  bottom wave: f3dfe6
-  background: f2e9e4 */
-  background-image: url("./assets/layeredWaves.svg");
-  background-position: center;
-  background-size: cover;
-}
 
 
 h1 {
-  font-size: var(--primary-title-size);
+  font-size: clamp(2.75rem, 12vw, var(--primary-title-size));
 }
 
 h2 {
@@ -62,8 +56,21 @@ h3 {
   color: var(--text-primary);
 }
 
+#homeSection {
+  min-height: 100dvh; /* keeps waves visible behind phone browser bars */
+  background-color: var(--page-bg);
+  background-image: url("./assets/waves-layered.svg");
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: 100% clamp(100px, 23vh, 300px);
+}
+
+#aboutSection {
+  background: linear-gradient(to bottom, var(--bottom-wave), var(--page-bg) 300px);
+}
+
 section {
-  background-color: var(--primary-bg);
+  background-color: var(--page-bg);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -81,11 +88,15 @@ i {
 
 
 @media(max-width: 480px) {
-  h1 {
-    font-size: 4.5rem; 
-  } 
+
   section {
     gap: 0.5rem; 
   }
 
+}
+@media (max-width: 640px) {
+  #homeSection {
+    background-size: 250% clamp(100px, 24vh, 120px);
+    background-position: bottom left;
+  }
 }
