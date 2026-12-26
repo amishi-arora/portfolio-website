@@ -8,10 +8,14 @@ import Examify from "./assets/ProjectPhotos/Examify.png"
 
 export const aboutDescription = [
     "Hi, I'm Amishi! I'm a third-year Computer Science student at the University of British Columbia, passionate about building creative solutions that make a real-world impact.",
-    "I've previously interned as a Software Developer and Software Quality Assurance Engineer at the BCMEA, and as a Software Developer at TeejLab. Through these roles, I've gained hands-on experience building software, developing APIs, and creating automated tests and testing frameworks.",
-    "My experience across software development and quality assurance allows me to build reliable, well-tested solutions with a strong focus on quality and user experience.",
-    "Outside of tech, I enjoy baking, reading, and spending time with my family and friends.",
+   "I especially enjoy backend development and exploring how AI can solve everyday problems. I like working through the logic behind the scenes, from designing APIs to building AI features that are actually useful."
 ]
+
+export const interests = [
+    { name: "Baking", desc: "When I'm not testing code, I'm testing new cake recipes.", icon: "M5 12h14l-2 9H7zM4 12c0-4 3-5 5-5 0-5 7-5 7 0 2 0 4 1 4 5" },
+    { name: "Reading", desc: "It's me and my Kindle against the world.", icon: "M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zv14" },
+    { name: "Gym", desc: "Lifting weights is how I clear my head.", icon: "M5 8a1.5 1.5 0 0 1 3 0v8a1.5 1.5 0 0 1-3 0zM16 8a1.5 1.5 0 0 1 3 0v8a1.5 1.5 0 0 1-3 0zM8 12h8M5 10H4a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h1M19 10h1a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-1" },
+];
 
 export const projectDescriptions = [
     {

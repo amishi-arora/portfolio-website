@@ -1,67 +1,131 @@
-.aboutContentContainer {
-    box-sizing: border-box;
-    background-color: var(--card-bg);
+.about {
     display: flex;
-    flex-direction: row;
-    gap: 4rem;
-    width: 65%;
-    padding: 2.5rem;
-    border-radius: 2rem;
-    border: solid 0.5rem var(--border-color);
     align-items: center;
+    justify-content: center;
+    gap: clamp(3rem, 6vw, 7rem);
+    width: min(80%, 90rem);
+    padding: 3rem 0;
 }
 
-.aboutImage {
-    width: 30%;
+.photo {
+    position: relative;
+    flex: 0 0 clamp(22rem, 19vw, 30rem);
+}
+
+.photo img {
+    position: relative;
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    aspect-ratio: 4 / 5;
     object-fit: cover;
-    border-radius: 1rem;
-    transition: transform 0.25s ease;
+    padding: 0.6rem;
+    background: var(--card-bg);
+    border-radius: 1.5rem;
+    box-shadow: 0 18px 36px rgba(120, 70, 85, 0.18);
+    transition: transform 0.25s ease-in-out;
 }
 
-.aboutImage:hover {
-    transform: scale(1.02);
+.photo img:hover {
+    transform: scale(1.005);
 }
 
-.textContainer {
-    font-size: 1.1rem;
+
+.text {
+    flex: 1;
     text-align: left;
+    font-size: 1.15rem;
+    line-height: 1.7;
 }
 
-.textContainer p {
-    margin: 0.8rem 0; 
+.title {
+    position: relative;
+    display: inline-block;
+    margin: 0 0 1rem;
+    font-size: var(--secondary-title-size);
 }
 
-.links a {
-    color: var(--about-link-color);
-}
-
-.links a:hover {
+.label {
+    margin: 1.5rem 0 0.75rem;
+    font-size: 1.2rem;
     color: var(--about-link-hover);
 }
 
-@media(max-width: 1000px) {
-    .aboutContentContainer {
-        flex-direction: column; 
-        width: 90%; 
-        gap: 2rem; 
-        padding: 1.5rem; 
-    }
-    .aboutImage{
-        width: 60%; 
-        max-width: 15.5rem;
-    }
-
-    .textContainer {
-        text-align: center; 
-        font-size: 1rem; 
-    }
-
+.notes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
 }
 
-@media(max-width: 480px) {
-    .aboutContentContainer {
-        border-width: 0.4rem; 
-    }
-
+.notes li {
+    flex: 1;
+    min-width: 8rem;
+    padding: 1rem;
+    background: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 1.1rem;
+    font: 700 1rem var(--font-headings);
+    transition: transform 0.25s;
 }
 
+.notes li:hover {
+    transform: translateY(-6px);
+}
+
+.notes svg {
+    display: block;
+    width: 1.8rem;
+    height: 1.8rem;
+    margin-bottom: 0.4rem;
+    fill: none;
+    stroke: var(--about-link-hover);
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.notes small {
+    display: block;
+    margin-top: 0.25rem;
+    font: 400 0.9em/1.4 var(--font-primary);
+}
+
+.sparkleTop,
+.sparkleBottom {
+    position: absolute;
+    line-height: 1;
+    color: var(--button-primary-bg);
+}
+
+.sparkleTop {
+    top: -0.1em;
+    right: -0.8em;
+    font-size: 0.55em;
+}
+
+.sparkleBottom {
+    bottom: 0;
+    left: -1.8em;
+    font-size: 0.35em;
+}
+
+@media (max-width: 800px) {
+    .about {
+        flex-direction: column;
+        width: 90%;
+        gap: 2.5rem;
+    }
+
+    .photo {
+        flex: none;
+        width: min(70%, 16rem);
+    }
+
+    .text {
+        text-align: center;
+        font-size: 1rem;
+    }
+}

@@ -1,7 +1,6 @@
 import styles from "./Section.module.css"; 
-export default function Section({children, id, title}) {
+export default function Section({children, id}) {
     return <section id = {id}>
-        {title && <h2 data-aos="fade-up" className = {styles.title}>{title}</h2>}
         {children}
     </section>
 }

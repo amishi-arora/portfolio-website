@@ -22,10 +22,10 @@ function App() {
       <Section id="homeSection">
         <NameText />
       </Section>
-      <Section id="aboutSection" title="About Me">
+      <Section id="aboutSection">
         <AboutContent content = {aboutDescription}/>
       </Section>
-      <Section id="projectSection" title="Projects">
+      <Section id="projectSection">
         <ProjectCarousel />
       </Section>
     </>
