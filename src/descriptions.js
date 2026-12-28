@@ -17,6 +17,28 @@ export const interests = [
     { name: "Gym", desc: "Lifting weights is how I clear my head.", icon: "M5 8a1.5 1.5 0 0 1 3 0v8a1.5 1.5 0 0 1-3 0zM16 8a1.5 1.5 0 0 1 3 0v8a1.5 1.5 0 0 1-3 0zM8 12h8M5 10H4a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h1M19 10h1a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-1" },
 ];
 
+export const jobs = [
+    {
+        role: "Software Developer Intern", company: "Amazon · Payment Products", date: "Incoming May 2027",
+        text: "Joining the Payment Products team.", tags: []
+    },
+    {
+        role: "Software Engineer Intern", company: "BC Maritime Employers Association", date: "May – Aug 2026",
+        text: "Built B2B REST APIs and full-stack features, including an Excel import that cut manual processing time by 90%.",
+        tags: ["C#", "ASP.NET Core", "EF Core", "Blazor"]
+    },
+    {
+        role: "Software Quality Assurance Intern", company: "BC Maritime Employers Association", date: "Sep 2025 – Apr 2026",
+        text: "Built end-to-end, API and unit testing frameworks, cutting manual regression time by over 50%.",
+        tags: ["Selenium", "Playwright", "NUnit"]
+    },
+    {
+        role: "Software Engineer Intern", company: "TeejLab", date: "May – Aug 2024",
+        text: "Developed UI components and website features, and fixed bugs to improve cross-browser consistency.",
+        tags: ["HTML", "CSS", "JavaScript"]
+    },
+];
+
 export const projectDescriptions = [
     {
         "title": "Examify - AI Study Tool",

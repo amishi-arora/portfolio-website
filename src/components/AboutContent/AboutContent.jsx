@@ -12,8 +12,6 @@ export default function AboutContent({ content }) {
             <div className={styles.text}>
                 <h2 className={styles.title}>
                     About Me
-                    <span className={styles.sparkleTop} aria-hidden="true">✦</span>
-                    <span className={styles.sparkleBottom} aria-hidden="true">✦</span>
                 </h2>
 
                 {content.map((p, i) => <p key={i}>{p}</p>)}

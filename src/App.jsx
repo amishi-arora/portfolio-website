@@ -7,12 +7,13 @@ import NameText from "./components/NameText/NameText.jsx"
 import AboutContent from "./components/AboutContent/AboutContent.jsx";
 import NavBar from "./components/NavBar/NavBar.jsx"
 import ProjectCarousel from "./components/ProjectCarousel/ProjectCarousel.jsx";
+import Experience from "./components/Experience/Experience.jsx";
 
 function App() {
   useEffect(() => {
     AOS.init({
-      duration: 1000,      
-      once: false,         
+      duration: 1000,
+      once: false,
       easing: "ease-out-cubic",
     });
   }, []);
@@ -23,11 +24,15 @@ function App() {
         <NameText />
       </Section>
       <Section id="aboutSection">
-        <AboutContent content = {aboutDescription}/>
+        <AboutContent content={aboutDescription} />
+      </Section>
+      <Section id="experienceSection">
+        <Experience />
       </Section>
       <Section id="projectSection">
         <ProjectCarousel />
       </Section>
+
     </>
   )
 }
