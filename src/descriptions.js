@@ -8,7 +8,7 @@ import Examify from "./assets/ProjectPhotos/Examify.png"
 
 export const aboutDescription = [
     "Hi, I'm Amishi! I'm a third-year Computer Science student at the University of British Columbia, passionate about building creative solutions that make a real-world impact.",
-   "I especially enjoy backend development and exploring how AI can solve everyday problems. I like working through the logic behind the scenes, from designing APIs to building AI features that are actually useful."
+    "I especially enjoy backend development and exploring how AI can solve everyday problems. I like working through the logic behind the scenes, from designing APIs to building AI features that are actually useful."
 ]
 
 export const interests = [
@@ -37,6 +37,13 @@ export const jobs = [
         text: "Developed UI components and website features, and fixed bugs to improve cross-browser consistency.",
         tags: ["HTML", "CSS", "JavaScript"]
     },
+];
+
+export const sections = [
+    { label: "Home", id: "homeSection" },
+    { label: "About", id: "aboutSection" },
+    { label: "Experience", id: "experienceSection" },
+    { label: "Projects", id: "projectSection" },
 ];
 
 export const projectDescriptions = [

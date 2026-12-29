@@ -86,6 +86,9 @@ i {
   cursor: pointer;
 }
 
+#experienceSection {
+    scroll-margin-top: 6rem;
+}
 
 @media(max-width: 480px) {
 
