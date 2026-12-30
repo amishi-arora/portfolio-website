@@ -15,6 +15,9 @@ export default function Experience() {
                             className={styles.card}
                             data-aos="fade-right"
                         >
+                            {job.logo && (
+                                <img className={styles.logo} src={job.logo} alt={`${job.company} logo`} />
+                            )}
                             <h3>{job.role}</h3>
                             <div className={styles.company}>{job.company}</div>
                             <p className={styles.text}>{job.text}</p>

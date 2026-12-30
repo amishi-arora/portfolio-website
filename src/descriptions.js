@@ -5,6 +5,9 @@ import HabitTrackerImage from "./assets/ProjectPhotos/HabitTracker.png"
 import MathGamesImage from "./assets/ProjectPhotos/MathGames.png"
 import RecipeManagementImage from "./assets/ProjectPhotos/RecipeManagement.png"
 import Examify from "./assets/ProjectPhotos/Examify.png"
+import AmazonPhoto from "./assets/CompanyLogos/amazon.png"
+import BcmeaPhoto from "./assets/CompanyLogos/bcmea.png"
+import TeejLabPhoto from "./assets/CompanyLogos/teejlab.png"
 
 export const aboutDescription = [
     "Hi, I'm Amishi! I'm a third-year Computer Science student at the University of British Columbia, passionate about building creative solutions that make a real-world impact.",
@@ -19,23 +22,33 @@ export const interests = [
 
 export const jobs = [
     {
-        role: "Software Developer Intern", company: "Amazon · Payment Products", date: "Incoming May 2027",
-        text: "Joining the Payment Products team.", tags: []
+        role: "Software Development Engineer Intern ", 
+        company: "Amazon", 
+        date: "Incoming May 2027",
+        text: "Incoming on the Payment Products team.", 
+        tags: [],
+        logo: AmazonPhoto
+        
     },
     {
-        role: "Software Engineer Intern", company: "BC Maritime Employers Association", date: "May – Aug 2026",
+        role: "Software Engineer Intern", 
+        company: "BC Maritime Employers Association", 
+        date: "May – Aug 2026",
         text: "Built B2B REST APIs and full-stack features, including an Excel import that cut manual processing time by 90%.",
-        tags: ["C#", "ASP.NET Core", "EF Core", "Blazor"]
+        tags: ["C#", "ASP.NET Core", "EF Core", "Blazor"],
+        logo: BcmeaPhoto
     },
     {
         role: "Software Quality Assurance Intern", company: "BC Maritime Employers Association", date: "Sep 2025 – Apr 2026",
         text: "Built end-to-end, API and unit testing frameworks, cutting manual regression time by over 50%.",
-        tags: ["Selenium", "Playwright", "NUnit"]
+        tags: ["Selenium", "Playwright", "NUnit"],
+        logo: BcmeaPhoto
     },
     {
         role: "Software Engineer Intern", company: "TeejLab", date: "May – Aug 2024",
         text: "Developed UI components and website features, and fixed bugs to improve cross-browser consistency.",
-        tags: ["HTML", "CSS", "JavaScript"]
+        tags: ["HTML", "CSS", "JavaScript"],
+        logo: TeejLabPhoto
     },
 ];
 
