@@ -1,60 +1,75 @@
 .navBar {
-    display: flex;
-    justify-content: space-between;
     position: fixed;
+    top: 0;
+    left: 0;
     width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem 1.2rem;
     z-index: 1;
+    pointer-events: none; /* gaps don't block clicks */
 }
 
+.linksGroup,
+.contact {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.35rem;
+    background: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 999px;
+    box-shadow: 0 4px 16px rgba(120, 70, 85, 0.14);
+    pointer-events: auto;
+}
 
 .link {
-    color: var(--text-secondary);
-    padding: 1.2rem 0 0 2rem;
-    text-decoration: none;
-    font-family: var(--font-primary);
-    transition: all 0.4s ease;
-    font-size: 1.05rem;
-    background-color: transparent;
+    padding: 0.45rem 0.9rem;
     border: none;
+    border-radius: 999px;
+    background: transparent;
+    font-family: var(--font-primary);
+    font-size: 1rem;
+    color: var(--text-secondary);
+    transition: background-color 0.3s ease;
 }
 
-
-.link:hover {
-    color: var(--navlink-hover);
-    text-decoration: underline;
-}
-
+.link:hover,
 .active {
-    color: var(--navlink-hover);
-    text-decoration: underline;
+    background: var(--bottom-wave);
+    color: var(--about-link-hover);
 }
-
-
 
 .contact {
-    margin: 0.8rem;
-    font-size: 1.5rem;
-    justify-content: space-between;
+    font-size: 1.25rem;
 }
 
-.contact i {
-    padding: 0.5rem;
+.contact a {
+    display: flex;
+    padding: 0.3rem 0.5rem;
     color: var(--text-primary);
 }
 
-@media(max-width: 480px) {
-    .link {
+@media (max-width: 480px) {
+    .navBar {
+        justify-content: center;
         padding: 0.5rem;
-        font-size: 1rem;
+    }
+
+    .link {
+        padding: 0.35rem 0.45rem;
+        font-size: 0.85rem;
     }
 
     .contact {
-        margin: 0rem;
+        font-size: 1rem;
     }
 
-    .contact i {
-        padding: 0.2rem; 
-        font-size: 1.1rem; 
+    .contact a {
+        padding: 0.3rem;
     }
-
 }

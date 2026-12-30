@@ -9,7 +9,7 @@
 
 .photo {
     position: relative;
-    flex: 0 0 clamp(22rem, 19vw, 30rem);
+    flex-basis: clamp(16rem, 28vw, 26rem);
 }
 
 .photo img {

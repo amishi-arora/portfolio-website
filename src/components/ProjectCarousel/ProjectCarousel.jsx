@@ -26,7 +26,7 @@ export default function ProjectCarousel() {
         setupSnaps(carouselApi)
         onSelect(carouselApi);
         carouselApi.on('select', onSelect);
-        carouselApi.on('reinit', setupSnaps);
+        carouselApi.on('reInit', setupSnaps);
     }, [carouselApi, setupSnaps, onSelect])
 
 

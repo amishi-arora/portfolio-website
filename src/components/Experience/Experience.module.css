@@ -1,6 +1,6 @@
 .wrap {
     display: block;
-    width: 60%;
+    width: min(90%, 68rem);
     margin: 0 auto;
     padding: 3rem 0;
     text-align: left;
