@@ -35,7 +35,7 @@ export default function ProjectCarousel() {
             <h2>Projects</h2>
             <div className={styles.viewport} ref={carouselRef}>
                 <div className={styles.container}>
-                    {projectDescriptions.map((p, index) => <ProjectSlide key={p.title} title={p.title} description={p.description} image={p.image} tags={p.tags} gitHubLink={p.gitHubLink} demoLink={p.demoLink} isSelected={index === selectedIndex} />)}
+                    {projectDescriptions.map((p, index) => <ProjectSlide key={p.title} title={p.title} description={p.description} image={p.image} tags={p.tags} gitHubLink={p.gitHubLink} demoLink={p.demoLink} isSelected={index === selectedIndex} onPick={() => goTo(index)} />)}
                 </div>
             </div>
 
