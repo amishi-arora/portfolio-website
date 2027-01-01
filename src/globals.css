@@ -1,6 +1,6 @@
 :root {
---text-primary: #4c3e3b;
---text-secondary: #5e4d4a;
+  --text-primary: #4c3e3b;
+  --text-secondary: #5e4d4a;
 
 
   --card-bg: #fff9f8;
@@ -33,6 +33,7 @@
 
 html {
   scroll-behavior: smooth;
+  background-color: var(--page-bg);
 }
 
 body {
