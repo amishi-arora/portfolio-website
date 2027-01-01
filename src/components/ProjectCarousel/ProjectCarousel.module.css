@@ -12,22 +12,35 @@
   touch-action: pan-y pinch-zoom;
 }
 
-.nextAndPrevButt {
-  display: inline-flex; 
+.controls {
+  display: flex;
   align-items: center;
-  justify-content: center;
-  text-decoration: none;
-  font-size: 1.3rem;
-  width: 3.3rem;
-  height: 3.3rem;
-  border-radius: 50%;
-  background-color: var(--card-bg);
-  border: 0.25rem solid var(--border-color);
-  color: var(--border-color);
+  gap: 0.75rem;
+  width: fit-content;
+  margin: 1.25rem auto 0;
+  padding: 0.35rem 0.5rem;
+  background: var(--tag-bg);
+  border-radius: 999px;
 }
 
-.nextAndPrevButt:hover {
-  transform: translateY(-1px);
+.arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--about-link-color);
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.arrow:hover {
+  background: var(--card-bg);
 }
 
 .dotsContainer {
@@ -35,52 +48,48 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 0.5rem;
-  justify-content: flex-start; 
-}
-
-.buttonsContainer {
-  display: flex;
-  gap: 0.8rem;
-  align-items: center;
-  justify-content: flex-end; 
-  margin-top: 0.8rem;
 }
 
 .slideDots {
-  width: 13px;
-  height: 13px;
-  border-radius: 50%;
-  border: 2px solid var(--border-color);
-  background-color: transparent;
+  width: 9px;
+  height: 9px;
   padding: 0;
-  transition: all 0.25s ease;
+  border: none;
+  border-radius: 999px;
+  background: var(--top-wave);
+  cursor: pointer;
+  transition: width 0.3s ease, background-color 0.3s ease;
 }
 
 .slideDots:hover {
-  background-color: var(--border-color);
+  background: var(--button-primary-bg);
 }
 
-.highlightedDot {
-  background-color: var(--border-color);
+.highlightedDot,
+.highlightedDot:hover {
+  width: 24px;
+  background: var(--button-primary-hover);
 }
 
-.carouselControls {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-around
+.arrow:focus-visible,
+.slideDots:focus-visible {
+  outline: 2px solid var(--about-link-hover);
+  outline-offset: 2px;
 }
 
-@media(max-width: 768px) {
-  .buttonsContainer {
-    display: none; 
+@media (max-width: 768px) {
+  .arrow {
+    display: none;
   }
 
-  .carouselControls {
-    justify-content: center;
+  .controls {
+    padding: 0.7rem 1rem;
   }
+}
 
-  .dotsContainer {
-    margin-top: 0.5rem; 
+@media (prefers-reduced-motion: reduce) {
+  .arrow,
+  .slideDots {
+    transition: none;
   }
-
 }

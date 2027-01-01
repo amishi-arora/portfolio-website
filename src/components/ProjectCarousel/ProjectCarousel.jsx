@@ -2,7 +2,7 @@ import { useState, useEffect, useCallback } from 'react';
 import useEmblaCarousel from 'embla-carousel-react'
 import styles from "./ProjectCarousel.module.css"
 import ProjectSlide from '../ProjectSlide/ProjectSlide'
-import {projectDescriptions} from "../../descriptions.js";
+import { projectDescriptions } from "../../descriptions.js";
 
 export default function ProjectCarousel() {
     const [carouselRef, carouselApi] = useEmblaCarousel({ loop: true, duration: 30 })
@@ -39,27 +39,28 @@ export default function ProjectCarousel() {
                 </div>
             </div>
 
-            <div className={styles.carouselControls}>
+            <div className={styles.controls}>
+                <button type="button" aria-label="Previous project" className={styles.arrow} onClick={goToPrev}>
+                    <i className="fa-solid fa-chevron-left"></i>
+                </button>
+
                 <div className={styles.dotsContainer}>
-                    {
-                        scrollSnaps.map((_, index) => {
-                            const isActive = index === selectedIndex;
-                            return <button
-                                className={`${styles.slideDots} ${isActive ? styles.highlightedDot : ""}`}
-                                key={index}
-                                onClick={() => goTo(index)}
-                            >
-                            </button>
-                        })}
+                    {scrollSnaps.map((_, index) => {
+                        const isActive = index === selectedIndex;
+                        return <button
+                            type="button"
+                            aria-label={`Go to project ${index + 1}`}
+                            aria-current={isActive}
+                            className={`${styles.slideDots} ${isActive ? styles.highlightedDot : ""}`}
+                            key={index}
+                            onClick={() => goTo(index)}
+                        ></button>
+                    })}
                 </div>
-                <div className={styles.buttonsContainer}>
-                    <button className={styles.nextAndPrevButt} onClick={goToPrev}>
-                        <i className="fa-solid fa-chevron-left"></i>
-                    </button>
-                    <button className={styles.nextAndPrevButt} onClick={goToNext}>
-                        <i className="fa-solid fa-chevron-right"></i>
-                    </button>
-                </div>
+
+                <button type="button" aria-label="Next project" className={styles.arrow} onClick={goToNext}>
+                    <i className="fa-solid fa-chevron-right"></i>
+                </button>
             </div>
         </div>
     )
