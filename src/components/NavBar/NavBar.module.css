@@ -11,7 +11,16 @@
     gap: 0.5rem;
     padding: 0.8rem 1.2rem;
     z-index: 1;
-    pointer-events: none; /* gaps don't block clicks */
+    background: transparent;
+    transition: transform 0.35s ease, background-color 0.3s ease,
+        backdrop-filter 0.3s ease;
+}
+
+/* faint frosted wash once the page is scrolled */
+.scrolled {
+    background: rgba(255, 255, 255, 0.35);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
 }
 
 .linksGroup,
@@ -19,39 +28,69 @@
     display: flex;
     align-items: center;
     gap: 0.25rem;
-    padding: 0.35rem;
-    background: var(--card-bg);
-    border: 2px solid var(--border-color);
-    border-radius: 999px;
-    box-shadow: 0 4px 16px rgba(120, 70, 85, 0.14);
-    pointer-events: auto;
 }
 
 .link {
+    position: relative;
     padding: 0.45rem 0.9rem;
     border: none;
-    border-radius: 999px;
     background: transparent;
     font-family: var(--font-primary);
     font-size: 1rem;
     color: var(--text-secondary);
-    transition: background-color 0.3s ease;
+    transition: color 0.3s ease;
 }
 
 .link:hover,
-.active {
-    background: var(--bottom-wave);
+.link:focus-visible {
+    color: #a25766;;
+}
+
+.link.active {
     color: var(--about-link-hover);
 }
 
+/* soft curve, hidden until it "draws" from left to right */
+.link::after {
+    content: "";
+    position: absolute;
+    left: 0.9rem;
+    right: 0.9rem;
+    bottom: 0;
+    height: 7px;
+    background-color: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 8' preserveAspectRatio='none'%3E%3Cpath d='M2 2Q20 8 38 2' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 8' preserveAspectRatio='none'%3E%3Cpath d='M2 2Q20 8 38 2' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+    clip-path: inset(0 100% 0 0);
+    transition: clip-path 0.4s ease;
+}
+
+.link:hover::after,
+.link:focus-visible::after {
+    clip-path: inset(0 0 0 0);
+    opacity: 1; 
+}
+
+.link.active::after {
+    clip-path: inset(0 0 0 0);
+    opacity: 1;
+}
+
 .contact {
-    font-size: 1.25rem;
+    font-size: 1.3rem;
 }
 
 .contact a {
     display: flex;
     padding: 0.3rem 0.5rem;
     color: var(--text-primary);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact a:hover,
+.contact a:focus-visible {
+    color: #a25766;
 }
 
 @media (max-width: 480px) {
@@ -65,11 +104,32 @@
         font-size: 0.85rem;
     }
 
+    .link::after {
+        left: 0.45rem;
+        right: 0.45rem;
+    }
+
     .contact {
         font-size: 1rem;
     }
 
     .contact a {
         padding: 0.3rem;
+    }
+
+    /* slide away while scrolling down */
+    .hidden {
+        transform: translateY(calc(-100% - 2.5rem));
+    }
+
+    .hidden:has(:focus-visible) {
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .navBar,
+    .link::after {
+        transition: none;
     }
 }
