@@ -96,12 +96,17 @@
 .tags span {
     padding: 0.3rem 0.9rem;
     border-radius: 999px;
-    background: var(--bottom-wave);
+    background: var(--tag-bg);
     border: 1px solid var(--border-color);
     font-family: var(--font-headings);
     font-size: 13px;
     font-weight: 700;
     color: var(--about-link-hover);
+    transition: transform 0.02s ease-in-out;
+}
+
+.tags span:hover {
+  transform: scale(1.03);
 }
 
 .card {

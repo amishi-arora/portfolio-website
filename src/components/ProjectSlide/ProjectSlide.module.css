@@ -71,17 +71,19 @@
 
 .tags span {
   padding: 0.3rem;
+  border-radius: 999px;
   background: var(--tag-bg);
   border: 1px solid var(--border-color);
   border-radius: 999px;
+  font-family: var(--font-headings);
   font-size: 0.8rem;
-  font-weight: 500;
+  font-weight: 700;
   color: var(--about-link-hover);
-  transition: transform 0.08s ease;
+  transition: transform 0.02s ease-in-out;
 }
 
 .tags span:hover {
-  transform: scale(1.05);
+  transform: scale(1.03);
 }
 
 .actions {
