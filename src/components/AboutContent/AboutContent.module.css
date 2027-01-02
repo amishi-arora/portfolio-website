@@ -9,7 +9,7 @@
 
 .photo {
     position: relative;
-    flex-basis: clamp(16rem, 28vw, 26rem);
+    flex-basis: clamp(14rem, min(28vw, 45vh), 24.5rem);
 }
 
 .photo img {
@@ -34,7 +34,7 @@
 .text {
     flex: 1;
     text-align: left;
-    font-size: 1.15rem;
+    font-size: 1.12rem;
     line-height: 1.7;
 }
 

@@ -41,7 +41,7 @@ export default function ProjectCarousel() {
 
             <div className={styles.controls}>
                 <button type="button" aria-label="Previous project" className={styles.arrow} onClick={goToPrev}>
-                    <i className="fa-solid fa-chevron-left"></i>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 7Q9 11 9 12Q9 13 14 17" /></svg>
                 </button>
 
                 <div className={styles.dotsContainer}>
@@ -59,7 +59,7 @@ export default function ProjectCarousel() {
                 </div>
 
                 <button type="button" aria-label="Next project" className={styles.arrow} onClick={goToNext}>
-                    <i className="fa-solid fa-chevron-right"></i>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 7Q15 11 15 12Q15 13 10 17" /></svg>
                 </button>
             </div>
         </div>

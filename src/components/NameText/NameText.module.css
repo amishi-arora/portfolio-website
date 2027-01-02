@@ -21,7 +21,7 @@
 .subHeading {
     margin: 1rem 0 0;
     font-family: var(--font-headings);
-    font-size: clamp(1.25rem, 3vw, 1.8rem);
+    font-size: clamp(1.15rem, 2.5vw, 1.6rem);
     font-weight: 700;
     line-height: 1.3;
     text-align: center;
